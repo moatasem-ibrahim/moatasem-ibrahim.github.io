@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://moatasem-ibrahim.github.io/sitemap.xml
+Sitemap: https://moatasem-ibrahim.github.io/sitemap-images.xml
